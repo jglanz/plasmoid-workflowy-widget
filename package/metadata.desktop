@@ -13,3 +13,4 @@ X-KDE-PluginInfo-Version=1.0.0
 X-KDE-PluginInfo-Category=Utilities
 X-KDE-PluginInfo-License=GPL-3.0
 X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-FormFactors=desktop,panel
