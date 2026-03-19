@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Id": "org.kde.plasma.workflowy",
+        "Name": "WorkFlowy Widget",
+        "Description": "Display WorkFlowy nodes filtered by tag",
+        "Icon": "view-list-tree",
+        "Authors": [
+            {
+                "Name": "KDE Community",
+                "Email": "noreply@kde.org"
+            }
+        ],
+        "Category": "Utilities",
+        "License": "GPL-3.0",
+        "Version": "1.0.0",
+        "EnabledByDefault": true
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

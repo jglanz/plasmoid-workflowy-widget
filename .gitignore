@@ -1,0 +1,5 @@
+*.plasmoid
+node_modules/
+.idea/
+*.swp
+*~
